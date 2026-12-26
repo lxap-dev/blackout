@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; img-src 'self'; connect-src 'none'">
+<title>blackout: Hide secrets before you paste text into an AI</title>
+<meta name="description" content="Replaces passwords, keys, emails and names in your text with labels, and puts them back into the answer. Runs in your browser.">
+<link rel="canonical" href="https://lxap-dev.github.io/blackout/">
+<meta property="og:title" content="blackout: Hide secrets before you paste text into an AI">
+<meta property="og:description" content="Replaces passwords, keys, emails and names in your text with labels, and puts them back into the answer. Runs in your browser.">
+<meta property="og:url" content="https://lxap-dev.github.io/blackout/">
+<meta property="og:image" content="https://lxap-dev.github.io/blackout/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./">blackout</a><a href="https://github.com/lxap-dev/blackout">Code on GitHub</a></header>
+<main>
+<h1>Paste it. Black it out. Then ask the AI.</h1>
+<p class="lead">Passwords, keys, emails and addresses become labels like [EMAIL_1]. Paste the answer back and the real values return.</p>
+<div class="panes"><section><h2><label for="input">1. Your text</label></h2><textarea id="input" spellcheck="false" autocomplete="off" placeholder="Paste a log, a config file or an email"></textarea><div class="controls"><label class="grow"><span>Also hide these words</span><input id="words" autocomplete="off" placeholder="Company, project, names"></label><button id="example">Show an example</button></div></section>
+<section><h2 id="out-title">2. Safe to paste</h2><pre id="output" tabindex="0" aria-labelledby="out-title"></pre><div class="controls"><button id="copy" class="main" disabled>Copy safe text</button><p class="status" id="status" role="status"></p></div></section></div>
+<section id="back"><h2><label for="answer">3. Paste the AI's answer to get your values back</label></h2><div class="panes"><textarea id="answer" spellcheck="false" autocomplete="off" placeholder="The answer, with labels like [EMAIL_1]"></textarea><div><pre id="restored" tabindex="0" aria-label="Answer with your values"></pre><div class="controls"><button id="copy-back" disabled>Copy answer</button></div></div></div></section>
+<noscript><p class="status bad">This tool needs JavaScript.</p></noscript>
+</main>
+<footer><p>It finds known patterns, not everything. Read the result before you share it. Your text is gone when you close this page.</p><p>Free and open source, made by <a href="https://github.com/lxap-dev">Lxap</a>.</p></footer>
+</body>
+</html>

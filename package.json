@@ -1,0 +1,28 @@
+{
+  "name": "blackout",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Replace passwords, keys and personal data in text before you paste it into an AI, and put them back into the answer.",
+  "keywords": [
+    "privacy",
+    "redaction",
+    "secrets",
+    "pii",
+    "llm",
+    "chatgpt",
+    "claude",
+    "logs",
+    "browser"
+  ],
+  "license": "MIT",
+  "author": "Lxap",
+  "homepage": "https://lxap-dev.github.io/blackout/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxap-dev/blackout.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
