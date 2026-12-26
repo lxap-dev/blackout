@@ -8,4 +8,4 @@ mark { padding: .1em .35em; border-radius: .2em; background: var(--ink); color: 
 #back { margin-top: 2.5rem; padding-top: 1.75rem; border-top: 2px solid var(--ink); }
 #back textarea, #back pre { height: 12rem; }
 .status { flex: 1; }
-@media (max-width: 760px) { .panes { grid-template-columns: minmax(0, 1fr); } textarea, pre { height: 15rem; } }
+@media (max-width: 760px) { .panes { grid-template-columns: minmax(0, 1fr); } .status { flex-basis: 100%; } textarea, pre { height: 15rem; } }
