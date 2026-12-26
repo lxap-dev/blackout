@@ -2,6 +2,8 @@
 
 **Paste it. Black it out. Then ask the AI.**
 
+▶ **[Watch the 30-second video](https://youtube.com/shorts/tPbr0MlqWVI)**
+
 ![blackout replacing passwords and emails in a log with labels](site/preview.png)
 
 **[Open blackout in your browser](https://lxap-dev.github.io/blackout/)**, nothing to install.
