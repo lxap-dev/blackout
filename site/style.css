@@ -9,3 +9,12 @@ mark { padding: .1em .35em; border-radius: .2em; background: var(--ink); color: 
 #back textarea, #back pre { height: 12rem; }
 .status { flex: 1; }
 @media (max-width: 760px) { .panes { grid-template-columns: minmax(0, 1fr); } .status { flex-basis: 100%; } textarea, pre { height: 15rem; } }
+.more { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: 3rem; }
+.more a { padding-block: .6rem; font-weight: 650; }
+.more [aria-current] { text-decoration: none; color: var(--mute); }
+.guide { max-width: 65ch; margin-top: 4rem; }
+.guide h2 { margin-top: 2rem; font-size: 1.5rem; }
+.guide li { margin-bottom: .5rem; }
+.guide table { width: 100%; border-collapse: collapse; }
+.guide th, .guide td { width: 50%; padding: .6rem .75rem .6rem 0; border-top: 2px solid var(--ink); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.guide code { font: .9em var(--mono); }
